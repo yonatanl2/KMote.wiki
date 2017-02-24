@@ -1,3 +1,3 @@
-![](https://goo.gl/photos/CNDWXoG3BQ533dNJ9)
+![](http://i63.tinypic.com/15i524n.png)
 
 Welcome to the KMote wiki!
